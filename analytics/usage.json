@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-01T14:09:09+00:00",
+ "generated": "2026-12-02T04:10:27+00:00",
  "hostnames": [
   "vex.nullsetlabs.org",
   "arjun-mohanan.github.io"
@@ -53,6 +53,20 @@
    "sessions": 130,
    "views": 290,
    "engagedSessions": 90
+  },
+  {
+   "month": "2026-11",
+   "users": 174,
+   "sessions": 283,
+   "views": 542,
+   "engagedSessions": 190
+  },
+  {
+   "month": "2026-12",
+   "users": 8,
+   "sessions": 8,
+   "views": 18,
+   "engagedSessions": 6
   }
  ],
  "seasons": [
@@ -80,32 +94,36 @@
    }
   },
   {
-   "users": 93,
-   "newUsers": 90,
-   "sessions": 164,
-   "views": 322,
-   "engagedSessions": 104,
+   "users": 265,
+   "newUsers": 254,
+   "sessions": 455,
+   "views": 882,
+   "engagedSessions": 299,
    "season": "2026-2027 Override",
    "start": "2026-06-01",
-   "end": "2026-11-01",
+   "end": "2026-12-02",
    "complete": false,
    "channels": {
-    "Direct": 53,
-    "AI Assistant": 24,
-    "Organic Search": 11,
-    "Referral": 6,
-    "Unassigned": 1
+    "Direct": 159,
+    "AI Assistant": 52,
+    "Organic Search": 48,
+    "Referral": 9,
+    "Unassigned": 2
    },
    "sources": {
-    "(direct)": 53,
-    "chatgpt.com": 26,
-    "bing": 7,
+    "(direct)": 159,
+    "chatgpt.com": 53,
+    "bing": 32,
+    "duckduckgo": 6,
+    "cn.bing.com": 4,
+    "google": 4,
     "arjun-mohanan.github.io": 3,
-    "cn.bing.com": 2,
-    "(not set)": 1,
+    "(not set)": 2,
+    "yahoo": 2,
     "127.0.0.1:8766": 1,
-    "duckduckgo": 1,
-    "google": 1
+    "l.meta.ai": 1,
+    "nullsetlabs-umbrella.pages.dev": 1,
+    "perplexity.ai": 1
    }
   }
  ],
@@ -124,131 +142,153 @@
  "sections": [
   {
    "event": "view_home",
-   "count": 259,
-   "users": 56
+   "count": 450,
+   "users": 121
   },
   {
    "event": "view_team",
-   "count": 68,
-   "users": 17
-  },
-  {
-   "event": "view_signature",
-   "count": 50,
-   "users": 9
-  },
-  {
-   "event": "view_skills",
-   "count": 41,
-   "users": 6
-  },
-  {
-   "event": "view_events",
-   "count": 22,
-   "users": 7
+   "count": 403,
+   "users": 56
   },
   {
    "event": "view_event",
-   "count": 20,
-   "users": 8
+   "count": 226,
+   "users": 43
   },
   {
-   "event": "view_worlds",
-   "count": 20,
-   "users": 10
+   "event": "view_signature",
+   "count": 72,
+   "users": 18
   },
   {
-   "event": "view_teams",
-   "count": 18,
-   "users": 7
+   "event": "view_skills",
+   "count": 57,
+   "users": 16
   },
   {
    "event": "view_trueskill",
+   "count": 55,
+   "users": 22
+  },
+  {
+   "event": "view_events",
+   "count": 46,
+   "users": 22
+  },
+  {
+   "event": "view_teams",
+   "count": 41,
+   "users": 15
+  },
+  {
+   "event": "view_worlds",
+   "count": 32,
+   "users": 17
+  },
+  {
+   "event": "view_override",
    "count": 17,
    "users": 10
   },
   {
-   "event": "view_override",
-   "count": 13,
-   "users": 8
+   "event": "view_history",
+   "count": 15,
+   "users": 7
   }
  ],
  "timeBySection": [
   {
+   "section": "event",
+   "seconds": 15685,
+   "opened": 226,
+   "users": 39,
+   "avgSeconds": 69
+  },
+  {
    "section": "team",
-   "seconds": 1994,
-   "opened": 68,
-   "users": 15,
-   "avgSeconds": 29
+   "seconds": 10526,
+   "opened": 403,
+   "users": 52,
+   "avgSeconds": 26
   },
   {
    "section": "home",
-   "seconds": 1765,
-   "opened": 259,
-   "users": 48,
-   "avgSeconds": 7
-  },
-  {
-   "section": "trueskill",
-   "seconds": 468,
-   "opened": 17,
-   "users": 6,
-   "avgSeconds": 28
-  },
-  {
-   "section": "signature",
-   "seconds": 397,
-   "opened": 50,
-   "users": 8,
+   "seconds": 3654,
+   "opened": 450,
+   "users": 97,
    "avgSeconds": 8
   },
   {
+   "section": "trueskill",
+   "seconds": 1374,
+   "opened": 55,
+   "users": 19,
+   "avgSeconds": 25
+  },
+  {
+   "section": "history",
+   "seconds": 707,
+   "opened": 15,
+   "users": 7,
+   "avgSeconds": 47
+  },
+  {
+   "section": "signature",
+   "seconds": 621,
+   "opened": 72,
+   "users": 17,
+   "avgSeconds": 9
+  },
+  {
    "section": "worlds",
-   "seconds": 365,
-   "opened": 20,
-   "users": 9,
-   "avgSeconds": 18
-  },
-  {
-   "section": "override",
-   "seconds": 244,
-   "opened": 13,
-   "users": 6,
-   "avgSeconds": 19
-  },
-  {
-   "section": "teams",
-   "seconds": 171,
-   "opened": 18,
-   "users": 6,
-   "avgSeconds": 10
+   "seconds": 493,
+   "opened": 32,
+   "users": 15,
+   "avgSeconds": 15
   },
   {
    "section": "events",
-   "seconds": 160,
-   "opened": 22,
-   "users": 6,
-   "avgSeconds": 7
-  },
-  {
-   "section": "event",
-   "seconds": 139,
-   "opened": 20,
-   "users": 6,
-   "avgSeconds": 7
+   "seconds": 443,
+   "opened": 46,
+   "users": 21,
+   "avgSeconds": 10
   },
   {
    "section": "skills",
-   "seconds": 136,
+   "seconds": 373,
+   "opened": 57,
+   "users": 12,
+   "avgSeconds": 7
+  },
+  {
+   "section": "teams",
+   "seconds": 333,
    "opened": 41,
-   "users": 5,
-   "avgSeconds": 3
+   "users": 13,
+   "avgSeconds": 8
+  },
+  {
+   "section": "override",
+   "seconds": 261,
+   "opened": 17,
+   "users": 8,
+   "avgSeconds": 15
   }
  ],
  "ratings": [
   {
+   "section": "event",
+   "yes": 1,
+   "no": 1
+  },
+  {
    "section": "worlds",
    "yes": 1,
+   "no": 1
+  },
+  {
+   "section": "skills",
+   "yes": 0,
    "no": 1
   }
  ],
@@ -256,49 +296,95 @@
   {
    "reason": "data",
    "count": 1
+  },
+  {
+   "reason": "missing",
+   "count": 1
   }
  ],
  "clicks": [
   {
    "event": "search_team",
-   "count": 34,
-   "users": 11,
+   "count": 137,
+   "users": 36,
+   "value": 0.0
+  },
+  {
+   "event": "click_region_set",
+   "count": 29,
+   "users": 22,
+   "value": 0.0
+  },
+  {
+   "event": "click_region_only_off",
+   "count": 21,
+   "users": 3,
    "value": 0.0
   },
   {
    "event": "click_start_skills",
+   "count": 20,
+   "users": 5,
+   "value": 0.0
+  },
+  {
+   "event": "click_region_only_on",
    "count": 18,
    "users": 3,
    "value": 0.0
   },
   {
-   "event": "click_start_signature",
-   "count": 10,
-   "users": 3,
-   "value": 0.0
-  },
-  {
    "event": "click_leaders_tab_skillsMS",
-   "count": 9,
-   "users": 3,
+   "count": 14,
+   "users": 6,
    "value": 0.0
   },
   {
-   "event": "click_region_set",
-   "count": 9,
-   "users": 9,
+   "event": "click_region_open",
+   "count": 14,
+   "users": 6,
    "value": 0.0
   },
   {
-   "event": "click_skills_card",
-   "count": 8,
-   "users": 4,
+   "event": "click_brand_home",
+   "count": 13,
+   "users": 10,
+   "value": 0.0
+  },
+  {
+   "event": "click_start_signature",
+   "count": 12,
+   "users": 5,
+   "value": 0.0
+  },
+  {
+   "event": "click_trueskill_how",
+   "count": 10,
+   "users": 5,
    "value": 0.0
   },
   {
    "event": "click_leaders_tab_skillsHS",
+   "count": 9,
+   "users": 3,
+   "value": 0.0
+  },
+  {
+   "event": "click_skills_card",
+   "count": 9,
+   "users": 5,
+   "value": 0.0
+  },
+  {
+   "event": "click_leader_team",
    "count": 7,
-   "users": 2,
+   "users": 4,
+   "value": 0.0
+  },
+  {
+   "event": "click_trueskill_card",
+   "count": 6,
+   "users": 4,
    "value": 0.0
   },
   {
@@ -308,45 +394,45 @@
    "value": 0.0
   },
   {
-   "event": "click_brand_home",
+   "event": "click_archive",
    "count": 4,
    "users": 3,
    "value": 0.0
   },
   {
-   "event": "click_leader_team",
-   "count": 2,
-   "users": 2,
-   "value": 0.0
-  },
-  {
-   "event": "click_region_open",
-   "count": 2,
+   "event": "click_leaders_tab_titles",
+   "count": 3,
    "users": 2,
    "value": 0.0
   },
   {
    "event": "click_start_worlds",
+   "count": 3,
+   "users": 2,
+   "value": 0.0
+  },
+  {
+   "event": "click_trueskill_view_table",
+   "count": 3,
+   "users": 2,
+   "value": 0.0
+  },
+  {
+   "event": "click_watch_youtube",
+   "count": 3,
+   "users": 3,
+   "value": 0.0
+  },
+  {
+   "event": "click_leaders_tab_sig",
    "count": 2,
    "users": 1,
    "value": 0.0
   },
   {
-   "event": "click_trueskill_card",
+   "event": "click_trueskill_view_cards",
    "count": 2,
    "users": 2,
-   "value": 0.0
-  },
-  {
-   "event": "click_trueskill_how",
-   "count": 2,
-   "users": 2,
-   "value": 0.0
-  },
-  {
-   "event": "click_archive",
-   "count": 1,
-   "users": 1,
    "value": 0.0
   },
   {
@@ -362,19 +448,7 @@
    "value": 0.0
   },
   {
-   "event": "click_leaders_tab_titles",
-   "count": 1,
-   "users": 1,
-   "value": 0.0
-  },
-  {
-   "event": "click_region_only_off",
-   "count": 1,
-   "users": 1,
-   "value": 0.0
-  },
-  {
-   "event": "click_region_only_on",
+   "event": "click_skills_view_table",
    "count": 1,
    "users": 1,
    "value": 0.0
@@ -398,7 +472,13 @@
    "value": 0.0
   },
   {
-   "event": "click_watch_youtube",
+   "event": "click_team_videos",
+   "count": 1,
+   "users": 1,
+   "value": 0.0
+  },
+  {
+   "event": "click_watch_webcast",
    "count": 1,
    "users": 1,
    "value": 0.0
@@ -407,54 +487,66 @@
  "autoEvents": [
   {
    "event": "page_view",
-   "count": 322,
-   "users": 93,
+   "count": 882,
+   "users": 264,
    "value": 0.0
   },
   {
    "event": "scroll",
-   "count": 190,
-   "users": 44,
-   "value": 0.0
-  },
-  {
-   "event": "user_engagement",
-   "count": 169,
-   "users": 35,
+   "count": 459,
+   "users": 141,
    "value": 0.0
   },
   {
    "event": "session_start",
-   "count": 139,
-   "users": 93,
-   "value": 55.0
+   "count": 397,
+   "users": 258,
+   "value": 14901.0
+  },
+  {
+   "event": "user_engagement",
+   "count": 381,
+   "users": 112,
+   "value": 0.0
   },
   {
    "event": "click",
-   "count": 41,
-   "users": 11,
+   "count": 81,
+   "users": 33,
    "value": 0.0
   }
  ],
  "countries": [
   {
    "country": "United States",
-   "users": 77
+   "users": 198
   },
   {
    "country": "Singapore",
-   "users": 6
-  },
-  {
-   "country": "Taiwan",
-   "users": 3
+   "users": 16
   },
   {
    "country": "Canada",
-   "users": 2
+   "users": 9
   },
   {
    "country": "China",
+   "users": 8
+  },
+  {
+   "country": "Saudi Arabia",
+   "users": 8
+  },
+  {
+   "country": "Taiwan",
+   "users": 6
+  },
+  {
+   "country": "Australia",
+   "users": 3
+  },
+  {
+   "country": "Hong Kong",
    "users": 2
   },
   {
@@ -462,7 +554,19 @@
    "users": 2
   },
   {
-   "country": "Australia",
+   "country": "T\u00fcrkiye",
+   "users": 2
+  },
+  {
+   "country": "United Kingdom",
+   "users": 2
+  },
+  {
+   "country": "Argentina",
+   "users": 1
+  },
+  {
+   "country": "Azerbaijan",
    "users": 1
   },
   {
@@ -470,18 +574,22 @@
    "users": 1
   },
   {
-   "country": "Israel",
+   "country": "India",
    "users": 1
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "users": 51
+   "users": 186
   },
   {
    "device": "mobile",
-   "users": 43
+   "users": 79
+  },
+  {
+   "device": "tablet",
+   "users": 1
   }
  ]
 }
