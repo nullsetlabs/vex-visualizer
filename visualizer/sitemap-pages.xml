@@ -452,6 +452,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/14142A/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/14147S/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/14153M/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/1430X/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/14319H/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/14353M/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/14353S/</loc><lastmod>2026-11-28</lastmod></url>
@@ -1151,6 +1152,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/27508E/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/27508G/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/27508K/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/27508M/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2765A/</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2766A/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2769A/</loc><lastmod>2026-11-28</lastmod></url>
@@ -1302,6 +1304,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2989B/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2990H/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2990U/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/2990V/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2990W/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2996B/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/2996V/</loc><lastmod>2026-12-05</lastmod></url>
@@ -1475,6 +1478,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/32547B/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3258A/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3258C/</loc><lastmod>2026-09-27</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3260A/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3260R/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3260S/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3263S/</loc><lastmod>2026-07-31</lastmod></url>
@@ -1653,8 +1657,8 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3588Y/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3596R/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3596T/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/35993A/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/35993B/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/35993A/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/35993B/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/36010A/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3609X/</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/3612B/</loc><lastmod>2026-11-21</lastmod></url>
@@ -1791,9 +1795,12 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/393E/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/393R/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/393V/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946E/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946W/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946Z/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946E/</loc><lastmod>2027-02-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946H/</loc><lastmod>2027-02-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946N/</loc><lastmod>2027-02-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946S/</loc><lastmod>2027-02-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946W/</loc><lastmod>2027-02-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/3946Z/</loc><lastmod>2027-02-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/39475F/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/39475K/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/39475P/</loc><lastmod>2026-12-05</lastmod></url>
@@ -1906,11 +1913,11 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/42652D/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/42652E/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/42652F/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265E/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265P/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265E/</loc><lastmod>2027-02-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265P/</loc><lastmod>2027-02-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265T/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265X/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265Z/</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265X/</loc><lastmod>2027-02-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/4265Z/</loc><lastmod>2027-02-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/42703B/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/42703C/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/42747M/</loc><lastmod>2026-12-06</lastmod></url>
@@ -2515,6 +2522,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/5999Z/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/599X/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/60000X/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/60027X/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/60066S/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/60066X/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/6007X/</loc><lastmod>2026-11-07</lastmod></url>
@@ -2589,6 +2597,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/62024N/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/62024P/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/6210B/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/6210C/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/6210H/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/6210M/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/6210P/</loc><lastmod>2026-12-05</lastmod></url>
@@ -2702,6 +2711,9 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/654V/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/654W/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/654X/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/65519A/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/65519Z/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/65524C/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/65554A/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/65639A/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/65715Y/</loc><lastmod>2027-01-09</lastmod></url>
@@ -2959,6 +2971,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/72777Z/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7282H/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7282T/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/73037W/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7316D/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7316E/</loc><lastmod>2027-02-18</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7316F/</loc><lastmod>2027-02-18</lastmod></url>
@@ -2969,8 +2982,8 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/733B/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/733C/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/733D/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/73447A/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/73447B/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/73447A/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/73447B/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/73567E/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7368C/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7368G/</loc><lastmod>2026-12-05</lastmod></url>
@@ -3002,9 +3015,9 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/74100A/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/74100D/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/74100X/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/7410A/</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/7410A/</loc><lastmod>2027-02-25</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7410B/</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://vex.nullsetlabs.org/visualizer/team/7410D/</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/7410D/</loc><lastmod>2027-02-25</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7410K/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7410Z/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/74177E/</loc><lastmod>2026-11-21</lastmod></url>
@@ -3152,6 +3165,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7899G/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7899K/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/7899X/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/79014A/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/79096R/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/79097F/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/79163F/</loc><lastmod>2026-11-23</lastmod></url>
@@ -4054,6 +4068,7 @@
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/99989Y/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/999A/</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/team/Missing/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://vex.nullsetlabs.org/visualizer/team/UPSP1/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/trueskill/</loc><lastmod>2027-04-16</lastmod></url>
   <url><loc>https://vex.nullsetlabs.org/visualizer/worlds-qualifiers/</loc><lastmod>2027-04-16</lastmod></url>
 </urlset>
