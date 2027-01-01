@@ -1,15 +1,15 @@
 # VEX Visualizer usage report
 
-Generated 2026-12-02T04:10:27+00:00 from Google Analytics 4 (property 533952361). Counts only visits on vex.nullsetlabs.org, arjun-mohanan.github.io.
+Generated 2027-01-01T15:40:42+00:00 from Google Analytics 4 (property 533952361). Counts only visits on vex.nullsetlabs.org, arjun-mohanan.github.io.
 
 ## Season over season
 
-**2026-2027 Override (to date): 265 users, 1.6x the 2025-2026 Push Back season (162 users).**
+**2026-2027 Override (to date): 497 users, 3.1x the 2025-2026 Push Back season (162 users).**
 
 | Season | Dates | Users | Sessions | Page views | Engaged sessions |
 |---|---|---|---|---|---|
 | 2025-2026 Push Back | 2026-04-01 to 2026-05-31 | 162 | 395 | 587 | 167 |
-| 2026-2027 Override | 2026-06-01 to 2026-12-02 | 265 | 455 | 882 | 299 |
+| 2026-2027 Override | 2026-06-01 to 2027-01-01 | 497 | 864 | 1,498 | 524 |
 
 ## Comparison windows
 
@@ -23,11 +23,12 @@ GA4 default channel groups. Organic Search is Google and other search engines; D
 
 | Channel | 2025-2026 Push Back | 2026-2027 Override |
 |---|---|---|
-| Direct | 147 | 159 |
-| Organic Search | 13 | 48 |
-| AI Assistant | 0 | 52 |
-| Referral | 5 | 9 |
-| Unassigned | 1 | 2 |
+| Direct | 147 | 296 |
+| Organic Search | 13 | 102 |
+| AI Assistant | 0 | 84 |
+| Referral | 5 | 17 |
+| Unassigned | 1 | 4 |
+| Organic Social | 0 | 2 |
 
 ## Where they came from (users by source)
 
@@ -35,19 +36,21 @@ Top sites and apps that sent visitors; (direct) means no referring site. A user 
 
 | Source | 2025-2026 Push Back | 2026-2027 Override |
 |---|---|---|
-| (direct) | 147 | 159 |
-| chatgpt.com | 0 | 53 |
-| bing | 0 | 32 |
-| google | 13 | 4 |
-| arjun-mohanan.github.io | 5 | 3 |
-| duckduckgo | 0 | 6 |
-| cn.bing.com | 0 | 4 |
-| (not set) | 1 | 2 |
-| yahoo | 0 | 2 |
+| (direct) | 147 | 296 |
+| chatgpt.com | 0 | 87 |
+| bing | 0 | 67 |
+| google | 13 | 6 |
+| duckduckgo | 0 | 13 |
+| arjun-mohanan.github.io | 5 | 5 |
+| cn.bing.com | 0 | 8 |
+| yahoo | 0 | 6 |
+| (not set) | 1 | 3 |
+| github.com | 0 | 2 |
+| l.meta.ai | 0 | 2 |
+| m.facebook.com | 0 | 2 |
 | 127.0.0.1:8766 | 0 | 1 |
-| l.meta.ai | 0 | 1 |
-| nullsetlabs-umbrella.pages.dev | 0 | 1 |
-| perplexity.ai | 0 | 1 |
+| ca.search.yahoo.com | 0 | 1 |
+| duck.ai | 0 | 1 |
 
 ## Month by month
 
@@ -61,7 +64,8 @@ Top sites and apps that sent visitors; (direct) means no referring site. A user 
 | 2026-09 | 5 | 5 | 5 | 4 |
 | 2026-10 | 73 | 130 | 290 | 90 |
 | 2026-11 | 174 | 283 | 542 | 190 |
-| 2026-12 | 8 | 8 | 18 | 6 |
+| 2026-12 | 247 | 414 | 630 | 230 |
+| 2027-01 | 2 | 3 | 4 | 1 |
 
 ## Sections opened (since 2026-06-01)
 
@@ -69,17 +73,17 @@ From the page's view_* events (one per section opened).
 
 | Section | Times opened | Users |
 |---|---|---|
-| home | 450 | 121 |
-| team | 403 | 56 |
-| event | 226 | 43 |
-| signature | 72 | 18 |
-| skills | 57 | 16 |
-| trueskill | 55 | 22 |
-| events | 46 | 22 |
-| teams | 41 | 15 |
-| worlds | 32 | 17 |
-| override | 17 | 10 |
-| history | 15 | 7 |
+| team | 680 | 107 |
+| home | 612 | 190 |
+| event | 380 | 78 |
+| trueskill | 99 | 37 |
+| signature | 91 | 28 |
+| events | 79 | 35 |
+| skills | 72 | 26 |
+| worlds | 70 | 30 |
+| teams | 60 | 29 |
+| history | 38 | 19 |
+| override | 25 | 16 |
 
 ## Time spent in each section (since 2026-06-01)
 
@@ -87,17 +91,17 @@ Time the page was visible in each section (time_* events, measured from October 
 
 | Section | Total time | Times opened | Average per visit | Users |
 |---|---|---|---|---|
-| event | 4:21:25 | 226 | 1:09 | 39 |
-| team | 2:55:26 | 403 | 0:26 | 52 |
-| home | 1:00:54 | 450 | 0:08 | 97 |
-| trueskill | 22:54 | 55 | 0:25 | 19 |
-| history | 11:47 | 15 | 0:47 | 7 |
-| signature | 10:21 | 72 | 0:09 | 17 |
-| worlds | 8:13 | 32 | 0:15 | 15 |
-| events | 7:23 | 46 | 0:10 | 21 |
-| skills | 6:13 | 57 | 0:07 | 12 |
-| teams | 5:33 | 41 | 0:08 | 13 |
-| override | 4:21 | 17 | 0:15 | 8 |
+| event | 5:23:54 | 380 | 0:51 | 74 |
+| team | 4:51:20 | 680 | 0:26 | 100 |
+| home | 2:04:29 | 612 | 0:12 | 162 |
+| trueskill | 1:19:44 | 99 | 0:48 | 35 |
+| teams | 1:13:23 | 60 | 1:13 | 26 |
+| worlds | 32:27 | 70 | 0:28 | 29 |
+| signature | 24:01 | 91 | 0:16 | 26 |
+| history | 23:01 | 38 | 0:36 | 18 |
+| skills | 21:17 | 72 | 0:18 | 22 |
+| events | 16:56 | 79 | 0:13 | 34 |
+| override | 7:08 | 25 | 0:17 | 14 |
 
 ## Is this page useful? (since 2026-06-01)
 
@@ -105,13 +109,14 @@ Answers to the Yes / No line above the page footer. After No, visitors can pick 
 
 | Section | Yes | No |
 |---|---|---|
+| worlds | 3 | 2 |
 | event | 1 | 1 |
-| worlds | 1 | 1 |
+| history | 1 | 0 |
 | skills | 0 | 1 |
 
 | What could be better | Answers |
 |---|---|
-| Data looks wrong | 1 |
+| Data looks wrong | 2 |
 | Missing something I need | 1 |
 
 ## Clicks (since 2026-06-01)
@@ -120,61 +125,62 @@ From click_*, search_team and compare_regions events. Outbound links are also co
 
 | What was clicked | Clicks | Users |
 |---|---|---|
-| search_team | 137 | 36 |
-| click_region_set | 29 | 22 |
-| click_region_only_off | 21 | 3 |
+| search_team | 276 | 64 |
+| click_region_set | 43 | 34 |
+| click_region_only_off | 37 | 8 |
+| click_region_only_on | 23 | 6 |
+| click_brand_home | 21 | 12 |
+| click_trueskill_card | 21 | 10 |
 | click_start_skills | 20 | 5 |
-| click_region_only_on | 18 | 3 |
+| click_region_open | 19 | 11 |
+| click_trueskill_how | 16 | 8 |
+| click_leader_team | 15 | 8 |
 | click_leaders_tab_skillsMS | 14 | 6 |
-| click_region_open | 14 | 6 |
-| click_brand_home | 13 | 10 |
-| click_start_signature | 12 | 5 |
-| click_trueskill_how | 10 | 5 |
+| click_start_signature | 13 | 6 |
+| click_skills_card | 12 | 7 |
 | click_leaders_tab_skillsHS | 9 | 3 |
-| click_skills_card | 9 | 5 |
-| click_leader_team | 7 | 4 |
-| click_trueskill_card | 6 | 4 |
-| compare_regions | 5 | 2 |
-| click_archive | 4 | 3 |
+| compare_regions | 8 | 3 |
+| click_archive | 6 | 3 |
+| click_feedback_form | 4 | 3 |
+| click_trueskill_view_table | 4 | 3 |
+| click_help | 3 | 3 |
 | click_leaders_tab_titles | 3 | 2 |
 | click_start_worlds | 3 | 2 |
-| click_trueskill_view_table | 3 | 2 |
 | click_watch_youtube | 3 | 3 |
 | click_leaders_tab_sig | 2 | 1 |
+| click_skills_view_table | 2 | 2 |
 | click_trueskill_view_cards | 2 | 2 |
-| click_feedback_form | 1 | 1 |
-| click_help | 1 | 1 |
-| click_skills_view_table | 1 | 1 |
+| click_watch_webcast | 2 | 2 |
 | click_start_game | 1 | 1 |
 | click_start_titles | 1 | 1 |
 | click_start_week | 1 | 1 |
 | click_team_videos | 1 | 1 |
-| click_watch_webcast | 1 | 1 |
+| click_trueskill_page | 1 | 1 |
 
 ## Countries (this season)
 
 | Country | Users |
 |---|---|
-| United States | 198 |
-| Singapore | 16 |
-| Canada | 9 |
-| China | 8 |
+| United States | 309 |
+| China | 31 |
+| Taiwan | 24 |
+| Canada | 23 |
+| Singapore | 19 |
+| Australia | 11 |
+| Brazil | 10 |
+| Japan | 8 |
 | Saudi Arabia | 8 |
-| Taiwan | 6 |
-| Australia | 3 |
-| Hong Kong | 2 |
-| Japan | 2 |
-| Türkiye | 2 |
-| United Kingdom | 2 |
-| Argentina | 1 |
-| Azerbaijan | 1 |
-| Brazil | 1 |
-| India | 1 |
+| Vietnam | 7 |
+| Türkiye | 4 |
+| Argentina | 3 |
+| Germany | 3 |
+| Hong Kong | 3 |
+| India | 3 |
 
 ## Devices (this season)
 
 | Device | Users |
 |---|---|
-| desktop | 186 |
-| mobile | 79 |
+| desktop | 349 |
+| mobile | 148 |
 | tablet | 1 |
